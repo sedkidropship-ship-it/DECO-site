@@ -1609,6 +1609,7 @@ input, select { font-family: inherit; }
 
 @media (max-width: 768px) {
   .nav-links, .nav-actions .nav-icon-btn:not(.cart-btn):not(#searchToggle) { display: none; }
+  .nav-actions { margin-left: auto; }
   .hamburger { display: flex; }
   .products-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .hero-content { padding: 0 24px; }
